@@ -216,8 +216,7 @@ dialog{border:0;padding:0;color:var(--ink)}
 <section class="band" id="edition" data-n="First edition"><div class="in">
  <div><p>First edition</p><h2>June <span class="nb">16–18</span> 2027</h2><p>Le Diamant<br>Quebec City</p></div>
  <div class="win"><div class="tb">Le Diamant, Quebec City</div>
- <img class="ph" src="img/diamant.webp" alt="Aerial view of Le Diamant theatre at dusk, in the heart of Old Quebec" width="1700" height="956">
- <div class="st" id="sbar"></div></div>
+ <img class="ph" src="img/diamant.webp" alt="Aerial view of Le Diamant theatre at dusk, in the heart of Old Quebec" width="1700" height="956"></div>
 </div></section>
 
 <section class="band blue" id="guests" data-n="Guests"><div class="in">
@@ -291,7 +290,7 @@ dialog{border:0;padding:0;color:var(--ink)}
 </div></section>
 </main>
 
-<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Cookie Policy</a><a href="https://artsinteractifs.com/privacy-policy/">Privacy Policy</a><span class="sp">Photo of Le Diamant: Stéphane Bourgeois</span><span class="ver" title="Site version">v3</span></div></footer>
+<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Cookie Policy</a><a href="https://artsinteractifs.com/privacy-policy/">Privacy Policy</a><span class="sp">Photo of Le Diamant: Stéphane Bourgeois</span><span class="ver" title="Site version">v4</span></div></footer>
 
 <dialog id="gd" aria-labelledby="gn"><div class="tb"><span id="gt"></span><button class="x" id="gx" aria-label="Close"><svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="3"><path d="M3 3l12 12M15 3L3 15"/></svg></button></div><div id="gb"></div><div class="st"><button class="btn" id="gp">Previous</button><button class="btn" id="gq">Next</button></div></dialog>
 
@@ -314,7 +313,7 @@ const T=[['t_brouard','Martin Brouard',5,'Martin Brouard is an award-winning exe
 ['t_bilodeau','Olivier Bilodeau',3,'Olivier Bill Bilodeau first worked at the Montreal International Documentary Festival (RIDM) before co-founding the Quebec City Film Festival (FCVQ), where he served as Director of Programming and Administration. He later worked on programming for the Percéides and Rendez-vous Québec Cinéma. His interest in cinema ranges from Jacques Tati to Godzilla, with everything in between. Notably, he was the first person in his village to own a Game Boy, purchased with money he had earned himself as a paperboy.']];
 $('tl').innerHTML=T.map(([f,n,c,b])=>`<article data-n="${n}"><span class="pic" style="--c:${c===5?'#fffbee':C[c]}"><img src="img/p_${f}.webp" alt="Portrait of ${n}" width="560" height="600" loading="lazy"></span><h3>${n}</h3><p>${b}</p></article>`).join('');
 $('pl').innerHTML=[['quebec','Gouvernement du Québec'],['ville','Ville de Québec'],['cmf','Fonds des médias du Canada'],['desjardins','Desjardins'],['guilde','La Guilde du jeu vidéo du Québec'],['sabotage','Sabotage Studio'],['redbarrels','Red Barrels'],['beenox','Beenox'],['thunder','Thunder Lotus'],['clever','Clever Endeavour Games'],['berzerk','Berzerk Studio'],['imugi','Studio Imugi'],['polymorph','Polymorph Games'],['asylum','Indie Asylum']].map(([f,n])=>`<li><img src="img/p_${f}.webp" alt="${n}" loading="lazy"></li>`).join('');
-$('sbar').innerHTML='<span>Old Quebec, plus game studios across the city</span>';
+
 
 // guest window
 let cur=0;const gd=$('gd');
