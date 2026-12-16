@@ -51,7 +51,7 @@ window.GUESTS = [
     ],
     works: [
       { t: 'Celeste', y: '2018', img: 'g_celeste', url: 'https://store.steampowered.com/app/504230/' },
-      { t: 'City of None', y: '2027', img: 'g_cityofnone', url: 'https://store.steampowered.com/app/3189450/' }
+      { t: 'City of None', y: '2027', img: 'g_cityofnone', url: 'https://exok.com/games/cityofnone/' }
     ],
     site: { label: 'noelberry.ca', url: 'https://noelberry.ca/' },
     credit: { text: 'Photo: GDC, Wikimedia Commons (CC BY 2.0), cropped and recoloured', url: 'https://commons.wikimedia.org/wiki/File:Noel_Berry.png' }

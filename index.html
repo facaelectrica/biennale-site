@@ -291,7 +291,7 @@ dialog{border:0;padding:0;color:var(--ink)}
 </div></section>
 </main>
 
-<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Cookie Policy</a><a href="https://artsinteractifs.com/privacy-policy/">Privacy Policy</a><span class="sp">Photo of Le Diamant: Stéphane Bourgeois</span><span class="ver" title="Site version">v2</span></div></footer>
+<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Cookie Policy</a><a href="https://artsinteractifs.com/privacy-policy/">Privacy Policy</a><span class="sp">Photo of Le Diamant: Stéphane Bourgeois</span><span class="ver" title="Site version">v3</span></div></footer>
 
 <dialog id="gd" aria-labelledby="gn"><div class="tb"><span id="gt"></span><button class="x" id="gx" aria-label="Close"><svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="3"><path d="M3 3l12 12M15 3L3 15"/></svg></button></div><div id="gb"></div><div class="st"><button class="btn" id="gp">Previous</button><button class="btn" id="gq">Next</button></div></dialog>
 
@@ -319,7 +319,7 @@ $('sbar').innerHTML='<span>Old Quebec, plus game studios across the city</span>'
 // guest window
 let cur=0;const gd=$('gd');
 const show=i=>{cur=(i+G.length)%G.length;const g=G[cur];$('gt').textContent=`Guest ${cur+1} of ${G.length}`;
-$('gb').innerHTML=`<div>${face(g,1)}${g.credit?`<p class="cr">${E(g.credit.text)}</p>`:''}</div><div><h2 id="gn">${E(g.name)}</h2><p class="role">${E(g.role)}${g.studio?', '+E(g.studio):''}</p>${g.bio.map(p=>`<p>${E(p)}</p>`).join('')}${g.site?`<p><a href="${E(g.site.url)}">${E(g.site.label)}</a></p>`:''}<h3>Selected work</h3><ul class="works">${g.works.map(w=>`<li><a href="${E(w.url)}"><img src="img/${E(w.img)}.webp" alt="" width="460" height="215"><b>${E(w.t)}</b><small>${E(w.y)}</small></a></li>`).join('')}</ul></div>`;$('gb').scrollTop=0;if(!gd.open)gd.showModal()};
+const SRC=u=>/steampowered\.com/.test(u)?'Steam':new URL(u).hostname.replace(/^www\./,'');$('gb').innerHTML=`<div>${face(g,1)}${g.credit?`<p class="cr">${E(g.credit.text)}</p>`:''}</div><div><h2 id="gn">${E(g.name)}</h2><p class="role">${E(g.role)}${g.studio?', '+E(g.studio):''}</p>${g.bio.map(p=>`<p>${E(p)}</p>`).join('')}${g.site?`<p><a href="${E(g.site.url)}">${E(g.site.label)}</a></p>`:''}<h3>Selected work</h3><ul class="works">${g.works.map(w=>`<li><a href="${E(w.url)}"><img src="img/${E(w.img)}.webp" alt="" width="460" height="215"><b>${E(w.t)}</b><small>${E(w.y)} · ${E(SRC(w.url))} ↗</small></a></li>`).join('')}</ul></div>`;$('gb').scrollTop=0;if(!gd.open)gd.showModal()};
 $('grid').addEventListener('click',e=>{const b=e.target.closest('.g');if(b)show(+b.dataset.i)});
 $('gx').onclick=()=>gd.close();$('gp').onclick=()=>show(cur-1);$('gq').onclick=()=>show(cur+1);
 gd.addEventListener('click',e=>{if(e.target===gd)gd.close()});
