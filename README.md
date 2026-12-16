@@ -8,3 +8,6 @@ This repository is the only working copy. The earlier claude.ai artifact "Bienna
 The footer shows a version label (`<span class="ver">v#</span>` in `index.html`). Bump it by one on every publish so reviewers can tell the page has updated.
 
 Later, the custom domain artsinteractifs.com can be pointed here (Settings > Pages > Custom domain).
+
+## French version
+`fr/index.html` is the French page (switch in the header). Guest wording in French lives in `guests.fr.js`, which overrides the text in `guests.js` (links, images and years stay in `guests.js`). Any text change on the English page needs the same change on the French page. Bump the version label on both pages.
