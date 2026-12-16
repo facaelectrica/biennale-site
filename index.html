@@ -170,10 +170,11 @@ textarea.f{min-height:130px;resize:vertical}
 footer{background:var(--ink);color:var(--cream);padding:30px max(5vw,20px);font-size:15px}
 footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center}footer .sp{margin-left:auto}
 @media(max-width:1100px){footer .sp{margin:0;width:100%}}
+footer .ver{font-size:12px;opacity:.6;font-variant-numeric:tabular-nums}
 
 /* guest window */
 dialog{border:0;padding:0;color:var(--ink)}
-#gd{width:min(980px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);background:var(--cream);border:2px solid var(--ink);overflow:hidden}
+#gd{width:min(980px,calc(100vw - 24px));height:min(760px,calc(100dvh - 24px));max-width:none;max-height:calc(100dvh - 24px);background:var(--cream);border:2px solid var(--ink);overflow:hidden}
 #gd[open]{display:flex;flex-direction:column}
 ::backdrop{background:#0a1c44b3}
 #gd .tb{flex:none;justify-content:space-between;padding-right:6px}
@@ -182,7 +183,7 @@ dialog{border:0;padding:0;color:var(--ink)}
 #gb .pic{aspect-ratio:1;max-width:300px}
 #gb h2{font-size:clamp(30px,4.4vw,46px);text-transform:none;letter-spacing:0}
 #gb .role{font-weight:600;font-size:18px;margin:6px 0 18px;color:#a12c05}
-.cr{font-size:13.5px;line-height:1.4;margin-top:10px;color:#454a5c}
+.cr{font-size:12px;line-height:1.35;margin-top:6px;color:#6b6e78}
 .works{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:14px;list-style:none;padding:0;margin:10px 0 0}
 .works a{text-decoration:none;display:block}.works a:hover b{text-decoration:underline}
 .works img{width:100%;aspect-ratio:460/215;object-fit:cover;border:2px solid var(--ink)}.works b{display:block;line-height:1.25;margin-top:7px;font-size:16px}.works small{font-size:14.5px}
@@ -290,7 +291,7 @@ dialog{border:0;padding:0;color:var(--ink)}
 </div></section>
 </main>
 
-<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Cookie Policy</a><a href="https://artsinteractifs.com/privacy-policy/">Privacy Policy</a><span class="sp">Photo of Le Diamant: Stéphane Bourgeois</span></div></footer>
+<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Cookie Policy</a><a href="https://artsinteractifs.com/privacy-policy/">Privacy Policy</a><span class="sp">Photo of Le Diamant: Stéphane Bourgeois</span><span class="ver" title="Site version">v2</span></div></footer>
 
 <dialog id="gd" aria-labelledby="gn"><div class="tb"><span id="gt"></span><button class="x" id="gx" aria-label="Close"><svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="3"><path d="M3 3l12 12M15 3L3 15"/></svg></button></div><div id="gb"></div><div class="st"><button class="btn" id="gp">Previous</button><button class="btn" id="gq">Next</button></div></dialog>
 
@@ -318,7 +319,7 @@ $('sbar').innerHTML='<span>Old Quebec, plus game studios across the city</span>'
 // guest window
 let cur=0;const gd=$('gd');
 const show=i=>{cur=(i+G.length)%G.length;const g=G[cur];$('gt').textContent=`Guest ${cur+1} of ${G.length}`;
-$('gb').innerHTML=`<div>${face(g,1)}${g.credit?`<p class="cr"><a href="${E(g.credit.url)}">${E(g.credit.text)}</a></p>`:''}</div><div><h2 id="gn">${E(g.name)}</h2><p class="role">${E(g.role)}${g.studio?', '+E(g.studio):''}</p>${g.bio.map(p=>`<p>${E(p)}</p>`).join('')}${g.site?`<p><a href="${E(g.site.url)}">${E(g.site.label)}</a></p>`:''}<h3>Selected work</h3><ul class="works">${g.works.map(w=>`<li><a href="${E(w.url)}"><img src="img/${E(w.img)}.webp" alt="" width="460" height="215"><b>${E(w.t)}</b><small>${E(w.y)}</small></a></li>`).join('')}</ul></div>`;$('gb').scrollTop=0;if(!gd.open)gd.showModal()};
+$('gb').innerHTML=`<div>${face(g,1)}${g.credit?`<p class="cr">${E(g.credit.text)}</p>`:''}</div><div><h2 id="gn">${E(g.name)}</h2><p class="role">${E(g.role)}${g.studio?', '+E(g.studio):''}</p>${g.bio.map(p=>`<p>${E(p)}</p>`).join('')}${g.site?`<p><a href="${E(g.site.url)}">${E(g.site.label)}</a></p>`:''}<h3>Selected work</h3><ul class="works">${g.works.map(w=>`<li><a href="${E(w.url)}"><img src="img/${E(w.img)}.webp" alt="" width="460" height="215"><b>${E(w.t)}</b><small>${E(w.y)}</small></a></li>`).join('')}</ul></div>`;$('gb').scrollTop=0;if(!gd.open)gd.showModal()};
 $('grid').addEventListener('click',e=>{const b=e.target.closest('.g');if(b)show(+b.dataset.i)});
 $('gx').onclick=()=>gd.close();$('gp').onclick=()=>show(cur-1);$('gq').onclick=()=>show(cur+1);
 gd.addEventListener('click',e=>{if(e.target===gd)gd.close()});
