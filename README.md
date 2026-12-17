@@ -11,3 +11,6 @@ Later, the custom domain artsinteractifs.com can be pointed here (Settings > Pag
 
 ## French version
 `fr/index.html` is the French page (switch in the header). Guest wording in French lives in `guests.fr.js`, which overrides the text in `guests.js` (links, images and years stay in `guests.js`). Any text change on the English page needs the same change on the French page. Bump the version label on both pages.
+
+## Program page
+`program.html` (English) and `fr/programmation.html` (French) show the two public days: Thursday June 17 at Le Diamant (In Conversation, In Focus) and Friday June 18 (Studio Sessions). The VIP dinner, VIP cocktail and guest-only days are left out on purpose. Each session is a list item in `<ol class="sched">`; edit both pages together.
