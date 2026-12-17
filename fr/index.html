@@ -149,6 +149,7 @@ summary{cursor:pointer}.card summary{font-weight:600;padding:10px 0;text-decorat
 /* partners */
 .logos{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;list-style:none;margin:0;padding:0}
 .logos li{flex:0 0 calc(50% - 5px);height:124px;background:var(--paper);display:grid;place-items:center;padding:20px}
+.logos a{display:grid;place-items:center;width:100%;height:100%}.logos li:has(a:hover){outline:3px solid var(--blue);outline-offset:-3px}
 .logos img{max-height:84px;max-width:150px;width:auto;height:auto}
 @media(min-width:620px){.logos li{flex-basis:calc(25% - 8px);height:140px}}
 @media(min-width:1100px){.logos li{flex-basis:calc(100%/7 - 9px);padding:16px}.logos img{max-width:126px}}
@@ -296,7 +297,7 @@ dialog{border:0;padding:0;color:var(--ink)}
 </div></section>
 </main>
 
-<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Politique relative aux témoins</a><a href="https://artsinteractifs.com/privacy-policy/">Politique de confidentialité</a><span class="sp">Photo du Diamant : Stéphane Bourgeois</span><span class="ver" title="Version du site">v11</span></div></footer>
+<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Politique relative aux témoins</a><a href="https://artsinteractifs.com/privacy-policy/">Politique de confidentialité</a><span class="sp">Photo du Diamant : Stéphane Bourgeois</span><span class="ver" title="Version du site">v12</span></div></footer>
 
 <dialog id="gd" aria-labelledby="gn"><div class="tb"><span id="gt"></span><button class="x" id="gx" aria-label="Fermer"><svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="3"><path d="M3 3l12 12M15 3L3 15"/></svg></button></div><div id="gb"></div><div class="st"><button class="btn" id="gp">Précédent</button><button class="btn" id="gq">Suivant</button></div></dialog>
 
@@ -319,7 +320,7 @@ const T=[['t_brouard','Martin Brouard',5,'Martin Brouard est un producteur exéc
 ['t_tanguay','Antoine Tanguay',1,'Antoine Tanguay a été journaliste, critique et photographe avant de fonder les <a href="https://editionsalto.com/">Éditions Alto</a> en 2005. Président fondateur de la maison, il en assure aussi la direction littéraire et artistique depuis ses débuts. En 2019, il a fondé <a href="https://editionsalto.com/alea/">Alea</a>, une collection d’Alto consacrée à l’innovation et à l’exploration du potentiel des nouvelles formes narratives.'],
 ['t_bilodeau','Olivier Bilodeau',3,'Olivier Bill Bilodeau a d’abord travaillé aux <a href="https://ridm.ca/">Rencontres internationales du documentaire de Montréal</a> (RIDM) avant de cofonder le <a href="https://fcvq.ca/">Festival de cinéma de la ville de Québec</a> (FCVQ), où il a été directeur de la programmation et de l’administration. Il a ensuite travaillé à la programmation des <a href="https://perceides.ca/">Percéides</a> et des <a href="https://rendez-vous.quebeccinema.ca/">Rendez-vous Québec Cinéma</a>. Son intérêt pour le cinéma va de Jacques Tati à Godzilla, en passant par tout ce qu’il y a entre les deux. Fait à noter : il a été le premier de son village à posséder un Game Boy, acheté avec l’argent gagné comme camelot.']];
 $('tl').innerHTML=T.map(([f,n,c,b])=>`<article data-n="${n}"><span class="pic" style="--c:${c===5?'#fffbee':C[c]}"><img src="../img/p_${f}.webp" alt="Portrait de ${n}" width="560" height="600" loading="lazy"></span><h3>${n}</h3><p>${b}</p></article>`).join('');
-$('pl').innerHTML=[['quebec','Gouvernement du Québec'],['ville','Ville de Québec'],['cmf','Fonds des médias du Canada'],['desjardins','Desjardins'],['guilde','La Guilde du jeu vidéo du Québec'],['sabotage','Sabotage Studio'],['redbarrels','Red Barrels'],['beenox','Beenox'],['thunder','Thunder Lotus'],['clever','Clever Endeavour Games'],['berzerk','Berzerk Studio'],['imugi','Studio Imugi'],['polymorph','Polymorph Games'],['asylum','Indie Asylum']].map(([f,n])=>`<li><img src="../img/p_${f}.webp" alt="${n}" loading="lazy"></li>`).join('');
+$('pl').innerHTML=[['quebec','Gouvernement du Québec','https://www.quebec.ca/'],['ville','Ville de Québec','https://www.ville.quebec.qc.ca/'],['cmf','Fonds des médias du Canada','https://cmf-fmc.ca/fr/'],['desjardins','Desjardins','https://www.desjardins.com/'],['guilde','La Guilde du jeu vidéo du Québec','https://www.laguilde.quebec/'],['sabotage','Sabotage Studio','https://sabotagestudio.com/'],['redbarrels','Red Barrels','https://redbarrelsgames.com/'],['beenox','Beenox','https://www.beenox.com/'],['thunder','Thunder Lotus','https://thunderlotusgames.com/'],['clever','Clever Endeavour Games','https://cleverendeavourgames.com/'],['berzerk','Berzerk Studio','https://berzerkstudio.com/'],['imugi','Studio Imugi','https://studioimugi.com/'],['polymorph','Polymorph Games','https://www.polymorph.games/'],['asylum','Indie Asylum','https://www.indieasylum.com/']].map(([f,n,u])=>`<li><a href="${u}" title="${n}"><img src="../img/p_${f}.webp" alt="${n}" loading="lazy"></a></li>`).join('');
 
 
 // guest window
