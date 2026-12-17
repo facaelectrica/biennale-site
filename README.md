@@ -11,3 +11,6 @@ Later, the custom domain artsinteractifs.com can be pointed here (Settings > Pag
 
 ## French version
 `fr/index.html` is the French page (switch in the header). Guest wording in French lives in `guests.fr.js`, which overrides the text in `guests.js` (links, images and years stay in `guests.js`). Any text change on the English page needs the same change on the French page. Bump the version label on both pages.
+
+## Program page
+`program.html` (English) and `fr/programmation.html` (French) list the schedule for June 16, 17 and 18. Sessions go in the `P` object in each page's script (`d1`, `d2`, `d3`); a day with no sessions shows "Schedule to come".

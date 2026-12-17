@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<title>Programmation · Biennale des arts interactifs</title>
+<link rel="alternate" hreflang="en" href="../program.html">
+<meta name="description" content="La programmation de la Biennale des arts interactifs de Québec, du 16 au 18 juin 2027, au Diamant à Québec : conférences, conversations, ateliers, expositions et expériences immersives.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Jost:wght@600;700;800&display=swap">
+<style>
+
+:root{color-scheme:light;--blue:#2861ce;--deep:#0b3fae;--cream:#f7f2dc;--paper:#fffbee;--sand:#ddd2ab;--sand2:#e9e0c1;--ink:#161c30;--bar:#634449;--red:#d63a0a;--orange:#f04b15;--yellow:#f1e473;--green:#2fae5f;--dk:#033a27;--pink:#f29a81;--teal:#36a7c0;--sky:#4dafff;--grain:url(../img/grain.webp);--head:Jost,Futura,"Century Gothic",sans-serif;--up:#fffbe9 #a3946c #a3946c #fffbe9;--down:#a3946c #fffbe9 #fffbe9 #a3946c}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--blue);color:var(--ink);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:1.04;text-wrap:balance}
+h1,h2{font-weight:800;text-transform:uppercase;letter-spacing:-.005em}
+h2{font-size:clamp(36px,5vw,62px)}
+h3{font-weight:700;font-size:24px;line-height:1.15}
+p{margin:0 0 1em;text-wrap:pretty}p:last-child{margin-bottom:0}
+a{color:inherit;text-underline-offset:3px}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}
+.nb{white-space:nowrap}.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--paper);padding:10px 16px}
+
+.band{padding:clamp(56px,8vw,112px) max(5vw,20px);background-image:var(--grain)}
+.in{max-width:1240px;margin:auto}
+.blue{background-color:var(--blue);color:var(--paper)}
+.cream{background-color:var(--cream)}
+.top{display:grid;gap:14px 48px;margin-bottom:clamp(28px,4vw,48px)}
+.top p{max-width:60ch;font-size:19px}
+@media(min-width:900px){.top{grid-template-columns:1fr 1fr;align-items:end}}
+
+/* bevelled controls, from the poster's game window */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:9px 22px;background:var(--sand);color:var(--ink);border:3px solid;border-color:var(--up);border-radius:0;font-weight:600;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--sand2)}.btn:active{border-color:var(--down)}
+.btn.go{background:var(--yellow);border-color:#fffbe0 #a89a2c #a89a2c #fffbe0}.btn.go:hover{background:#f8ee97}
+.btn svg,.ic svg{width:20px;height:20px;flex:none}
+
+/* header: a desktop menu bar */
+header{position:sticky;top:0;z-index:20;background:var(--sand2);border-bottom:3px solid #a3946c;box-shadow:inset 0 2px #fffbe9}
+.hd{max-width:1400px;margin:auto;padding:0 max(2.2vw,16px);min-height:66px;display:flex;align-items:center;gap:22px}
+.hd .logo img{height:46px;width:auto}
+.when{font-size:14px;line-height:1.3;font-weight:500;border-left:2px solid #a3946c;padding-left:16px}
+nav{margin-left:auto;display:flex;align-items:center;gap:2px}
+nav a{padding:10px 12px;font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap}
+nav a:hover{background:var(--blue);color:var(--paper)}
+#menu{display:none;margin-left:auto}
+.lang{order:5;display:flex;flex:none;border:2px solid #a3946c;font-weight:600;font-size:14px;line-height:1}
+.lang a,.lang span{padding:7px 9px;text-decoration:none}.lang a:hover{background:var(--blue);color:var(--paper)}
+.lang [aria-current]{background:var(--ink);color:var(--paper)}
+@media(max-width:1320px){
+ .lang{margin-left:auto}#menu{order:6;margin-left:0}
+ #menu{display:inline-flex}
+ nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--sand2);border-bottom:3px solid #a3946c;padding:8px max(2.2vw,16px) 16px;max-height:calc(100dvh - 70px);overflow:auto}
+ nav.open{display:grid;grid-template-columns:1fr 1fr}
+ nav a{padding:13px 10px;font-size:18px;border-bottom:1px solid #c9bd94}
+}
+@media(max-width:480px){.when{display:none}.hd{justify-content:space-between}}
+
+footer{background:var(--ink);color:var(--cream);padding:30px max(5vw,20px);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center}footer .sp{margin-left:auto}
+@media(max-width:1100px){footer .sp{margin:0;width:100%}}
+footer .ver{font-size:12px;opacity:.6;font-variant-numeric:tabular-nums}
+
+.win{background:var(--sand);border:2px solid var(--ink);box-shadow:10px 10px 0 #161c3033}
+.tb{background:var(--bar);color:var(--paper);min-height:40px;padding:5px 14px;display:flex;align-items:center;gap:12px;font-weight:600;font-size:16px}
+.win .ph{aspect-ratio:16/9;object-fit:cover;width:100%}
+.st{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:9px 12px;border-top:3px solid #fffbe9;font-size:15px;font-weight:500}
+.ic{width:32px;height:32px;display:grid;place-items:center;border:2px solid;border-color:var(--up);background:var(--sand2)}.ic svg{width:16px;height:16px}
+.ic.gr{background:var(--green)}.ic.r{background:var(--orange)}
+
+
+/* program */
+.hero{padding-block:clamp(44px,6vw,88px)}
+.hero h1{font-size:clamp(28px,9vw,104px);line-height:1}
+.hero .t>p{font-size:20px;max-width:58ch;margin:24px 0 30px}
+.jump{display:flex;flex-wrap:wrap;gap:10px}
+.kinds{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:30px 0 0;padding:0}
+.kinds li{padding:6px 14px;border:2px solid #fffbee88;font-weight:500}
+#days{background-color:var(--sky)}
+#days .in{display:grid;gap:clamp(28px,4vw,44px)}
+.day{scroll-margin-top:96px}
+.day .tb{justify-content:space-between;font-size:17px}
+.day .tb b{font:700 15px var(--head);letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.day .bd{background:var(--paper);border-top:3px solid #fffbe9;padding:clamp(18px,3vw,32px)}
+.day h2{font-size:clamp(34px,5vw,56px)}
+.day h2 small{display:block;font:600 19px/1.4 "IBM Plex Sans",sans-serif;text-transform:none;letter-spacing:0;margin-top:8px;color:#a12c05}
+.sched{list-style:none;margin:22px 0 0;padding:0;border-top:3px solid var(--ink)}
+.sched li{display:grid;grid-template-columns:110px 1fr;gap:4px 22px;padding:16px 0;border-bottom:1px solid #161c3055}
+.sched time{font-weight:600;font-variant-numeric:tabular-nums}
+.sched h3{font-size:22px}.sched .k{display:inline-block;font-size:14px;font-weight:600;padding:1px 8px;margin-bottom:6px;background:var(--yellow);border:1px solid var(--ink)}
+.sched p{margin:6px 0 0;font-size:16px}.sched .who{font-weight:600}
+@media(max-width:560px){.sched li{grid-template-columns:1fr}}
+.soon{display:flex;gap:16px;align-items:center;margin-top:22px;padding:18px;border:2px dashed #161c3077;font-size:18px;font-weight:500}
+.soon .ic{flex:none;width:40px;height:40px}.soon .ic svg{width:20px;height:20px}
+#newsletter{background-color:var(--red);color:var(--paper)}
+#newsletter .in{display:grid;gap:30px;align-items:center}
+@media(min-width:900px){#newsletter .in{grid-template-columns:1fr 190px}}
+#newsletter .bird{width:190px}@media(max-width:899px){#newsletter .bird{display:none}}
+#newsletter p{font-size:19px;max-width:60ch;margin:16px 0 24px}
+#newsletter h2{font-size:clamp(28px,9vw,62px)}
+nav a[aria-current]{background:var(--ink);color:var(--paper)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header data-n="Header"><div class="hd">
+ <a class="logo" href="./" aria-label="Biennale des arts interactifs de Québec, accueil"><img src="../img/logo.webp" alt="Biennale des arts interactifs de Québec" width="720" height="263"></a>
+ <div class="when">16 au 18 juin 2027<br>Le Diamant, Québec</div>
+ <button id="menu" class="btn" aria-expanded="false" aria-controls="nav">Menu</button>
+ <nav id="nav" aria-label="Principal"><a href="programmation.html" aria-current="page">Programmation</a><a href="./#guests">Personnes invitées</a><a href="./#about">À propos</a><a href="./#team">L’équipe</a><a href="./#news">Actualités</a><a href="./#faq">FAQ</a><a href="./#partners">Partenaires</a><a href="./#contact">Contact</a></nav>
+ <div class="lang" aria-label="Langue"><a href="../program.html" lang="en" hreflang="en" title="English version">EN</a><span aria-current="true">FR</span></div>
+</div></header>
+
+<main id="main">
+<section class="band blue hero" id="top" data-n="Program"><div class="in">
+ <div class="t"><h1>La programmation</h1>
+ <p>Trois jours au Diamant, à Québec, qui réunissent des créateurs et créatrices de jeux et des artistes du cinéma, du théâtre, de la danse, de la littérature, de la musique, des arts visuels et du milieu universitaire. La programmation complète sera dévoilée graduellement d’ici l’événement.</p>
+ <div class="jump"><a class="btn" href="#d1">Mer. 16 juin</a><a class="btn" href="#d2">Jeu. 17 juin</a><a class="btn" href="#d3">Ven. 18 juin</a></div>
+<ul class="kinds" aria-label="Au programme"><li>Conférences</li><li>Discussions</li><li>Ateliers</li><li>Expositions</li><li>Expériences immersives</li></ul></div>
+</div></section>
+
+<section class="band" id="days" data-n="Days"><div class="in">
+<article class="win day" id="d1" aria-labelledby="d1h"><div class="tb"><span>Le Diamant</span><b>Jour 1</b></div><div class="bd">
+ <h2 id="d1h">Mercredi<small>16 juin 2027</small></h2>
+ <ol class="sched" data-day="d1" hidden></ol>
+ <p class="soon" data-soon="d1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span>Horaire à venir. Abonnez-vous à l’infolettre pour l’apprendre en premier.</span></p>
+</div></article>
+<article class="win day" id="d2" aria-labelledby="d2h"><div class="tb"><span>Le Diamant</span><b>Jour 2</b></div><div class="bd">
+ <h2 id="d2h">Jeudi<small>17 juin 2027</small></h2>
+ <ol class="sched" data-day="d2" hidden></ol>
+ <p class="soon" data-soon="d2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span>Horaire à venir. Abonnez-vous à l’infolettre pour l’apprendre en premier.</span></p>
+</div></article>
+<article class="win day" id="d3" aria-labelledby="d3h"><div class="tb"><span>Le Diamant</span><b>Jour 3</b></div><div class="bd">
+ <h2 id="d3h">Vendredi<small>18 juin 2027</small></h2>
+ <ol class="sched" data-day="d3" hidden></ol>
+ <p class="soon" data-soon="d3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span>Horaire à venir. Abonnez-vous à l’infolettre pour l’apprendre en premier.</span></p>
+</div></article>
+</div></section>
+
+<section class="band" id="newsletter" data-n="Newsletter"><div class="in">
+ <div><h2>Découvrez la programmation en premier</h2><p>Abonnez-vous à notre infolettre : nous vous écrirons dès que chaque volet de la programmation sera annoncé.</p>
+ <div class="jump"><a class="btn go" href="./#newsletter">S’abonner à l’infolettre</a><a class="btn" href="./#guests">Découvrir les personnes invitées</a></div></div>
+ <img class="bird" src="../img/bird_w.webp" alt="" width="360" height="360">
+</div></section>
+</main>
+
+<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Politique relative aux témoins</a><a href="https://artsinteractifs.com/privacy-policy/">Politique de confidentialité</a><span class="sp"></span><span class="ver" title="Version du site">v10</span></div></footer>
+
+<script>
+{
+// The schedule. Add sessions to a day as they are announced, for example:
+// d1:[{t:'10:00',k:'Keynote',h:'Session title',w:'Speaker names',p:'One-line description'}]
+const P={d1:[],d2:[],d3:[]};
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+for(const d in P){if(!P[d].length)continue;const ol=document.querySelector(`[data-day="${d}"]`);
+ol.innerHTML=P[d].map(s=>`<li><time>${E(s.t)}</time><div>${s.k?`<span class="k">${E(s.k)}</span>`:''}<h3>${E(s.h)}</h3>${s.w?`<p class="who">${E(s.w)}</p>`:''}${s.p?`<p>${E(s.p)}</p>`:''}</div></li>`).join('');
+ol.hidden=false;document.querySelector(`[data-soon="${d}"]`).hidden=true}
+const nav=$('nav'),menu=$('menu'),om=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o);menu.textContent=o?'Fermer':'Menu'};
+menu.onclick=()=>om(!nav.classList.contains('open'));nav.addEventListener('click',()=>om(false));
+}
+</script>
+</body>
+</html>
