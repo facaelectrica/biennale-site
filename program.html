@@ -84,6 +84,23 @@ footer .ver{font-size:12px;opacity:.6;font-variant-numeric:tabular-nums}
 .fmts .tb{min-height:36px;font-size:15px;justify-content:space-between}
 .fmts li>div{padding:16px 18px 20px}.fmts h3{font-size:26px;margin-bottom:8px}.fmts p{font-size:16px;line-height:1.5}
 @media(min-width:860px){.fmts{grid-template-columns:repeat(3,1fr)}}
+.day .tb a{color:inherit}
+.where a{color:inherit}.rooms b a{color:inherit}
+.locs{display:grid;gap:clamp(24px,3vw,36px)}
+.loc{display:grid;grid-template-rows:auto auto 1fr auto;scroll-margin-top:96px;background:var(--paper)}
+.loc .tb{grid-column:1/-1}
+.lm{background:var(--paper);border-bottom:2px solid var(--ink)}
+.lm .ph{aspect-ratio:16/9;object-fit:cover;width:100%}
+.lm .cr{padding:4px 12px 6px;margin:0}
+.lg{height:170px;display:grid;place-items:center;padding:28px}.lg img{max-height:100%;max-width:min(100%,300px);width:auto;height:auto}
+.li{padding:20px clamp(16px,2.4vw,28px) 24px}.li h3{font-size:30px}
+.ad{font-weight:600;color:#a12c05;margin:6px 0 12px}
+.spaces{list-style:none;margin:16px 0 20px;padding:0;border-top:2px solid var(--ink)}
+.spaces li{padding:10px 0;border-bottom:1px solid #161c3033}.spaces b{display:block;font:700 19px/1.25 var(--head)}.spaces span{font-size:15.5px}
+.map{display:block;width:100%;height:260px;border:0;border-top:2px solid var(--ink);background:var(--sand2)}
+@media(min-width:900px){.locs{grid-template-columns:1fr 1fr}.loc.big{grid-column:1/-1;grid-template-columns:5fr 4fr;grid-template-rows:auto auto 1fr}
+.loc.big .lm{grid-column:1;border-bottom:0;border-right:2px solid var(--ink)}.loc.big .li{grid-column:2;grid-row:2/4}
+.loc.big .map{grid-column:1;height:300px}}
 .st0{font-size:15px;font-weight:500;margin:0}
 .note{margin-top:28px!important;font-size:16px!important;max-width:70ch;opacity:.92}
 #days{background-color:var(--sky)}
@@ -137,21 +154,45 @@ nav a[aria-current]{background:var(--ink);color:var(--paper)}
 <section class="band blue hero" id="top" data-n="Program"><div class="in">
  <div class="t"><h1>The program</h1>
  <p>Two days open to every ticket holder. On Thursday, conversations and talks at Le Diamant in Old Québec. On Friday, our guests visit local game studios for smaller, more personal sessions.</p>
- <div class="jump"><a class="btn" href="#thu">Thursday, June 17</a><a class="btn" href="#fri">Friday, June 18</a></div>
+ <div class="jump"><a class="btn" href="#thu">Thursday, June 17</a><a class="btn" href="#fri">Friday, June 18</a><a class="btn" href="#places">Getting there</a></div>
  <ul class="fmts"><li><div class="tb"><span>Thursday morning</span></div><div><h3>In Conversation</h3><p>Three hour-long fireside chats at the same time, in separate rooms. Pick one, and stay for the Q&amp;A.</p></div></li><li><div class="tb"><span>Thursday afternoon</span></div><div><h3>In Focus</h3><p>Forty-five minutes with each speaker on the main stage: their work, their creative vision and your questions.</p></div></li><li><div class="tb"><span>Friday</span></div><div><h3>Studio Sessions</h3><p>Local studios host our guests for 90-minute conversations among people who make interactive work.</p></div></li></ul>
- <p class="note">The conversations and talks will be filmed for a documentary about this first edition. The documentary and the conversations will always be free to watch on our website.</p></div>
+ </div>
 </div></section>
 
 <section class="band" id="days" data-n="Days"><div class="in">
-<article class="win day" id="thu" aria-labelledby="thuh"><div class="tb"><span>Le Diamant</span><b>Day 1</b></div><div class="bd">
+<article class="win day" id="thu" aria-labelledby="thuh"><div class="tb"><a href="#loc-diamant">Le Diamant ↓</a><b>Day 1</b></div><div class="bd">
  <h2 id="thuh">Thursday<small>June 17, 2027</small></h2>
- <ol class="sched"><li class="sm"><time>9:30 AM</time><h3>Doors open, with coffee and pastries in the Foyer</h3></li><li class="sm"><time>10:00 AM</time><h3>Welcome from the organizers</h3></li><li><time>10:30 AM</time><div><span class="k">In Conversation</span><h3>Three fireside chats</h3><p>Three relaxed, hour-long conversations take place at the same time in separate rooms. Choose the one you want to join. Each ends with a short audience Q&amp;A.</p><ul class="rooms"><li><b>Foyer 1</b><span>Patrice Désilets</span></li><li><b>Foyer 2</b><span>Jason Roberts and Thierry Boulanger</span><small>Hosted by Luis Antonio</small></li><li><b>Foyer 3, backstage</b><span>Maddy Thorson and Noel Berry</span></li></ul></div></li><li class="sm"><time>12:00 PM</time><h3>Lunch break</h3></li><li><time>1:00 PM</time><div><span class="k">In Focus</span><h3>Five talks on the main stage</h3><p class="where">Main Stage FMC, Salle Hydro-Québec</p><p>Each speaker shares their work and creative vision for 45 minutes, then takes questions from the audience.</p><ol class="talks"><li><time>1:00</time><span><b>Sam Barlow</b><small>Her Story, Telling Lies, Immortality</small></span></li><li class="sm"><time>1:45</time><span>Short break</span></li><li><time>1:55</time><span><b>Michał Drozdowski and Przemek Marszał</b><small>This War of Mine, Frostpunk</small></span></li><li class="sm"><time>2:40</time><span>Short break</span></li><li><time>2:50</time><span><b>Jordan Mechner</b><small>Karateka, Prince of Persia, The Last Express</small></span></li><li class="sm"><time>3:35</time><span>Long break</span></li><li><time>3:55</time><span><b>Chris Bourassa and Tyler Sigman</b><small>Darkest Dungeon</small></span></li><li class="sm"><time>4:40</time><span>Short break</span></li><li><time>4:50</time><span><b>Bennett Foddy and Gabe Cuzzillo</b><small>Getting Over It, Ape Out, Baby Steps</small></span></li><li class="sm"><time>5:30</time><span>End of the talks</span></li></ol></div></li><li><time>8:00 PM</time><div><span class="k">Party</span><h3>Biennale party</h3><p class="where">Location to be announced</p><p>Free drinks with a coupon.</p></div></li></ol>
+ <ol class="sched"><li class="sm"><time>9:30 AM</time><h3>Doors open, with coffee and pastries in the Foyer</h3></li><li class="sm"><time>10:00 AM</time><h3>Welcome from the organizers</h3></li><li><time>10:30 AM</time><div><span class="k">In Conversation</span><h3>Three fireside chats</h3><p>Three relaxed, hour-long conversations take place at the same time in separate rooms. Choose the one you want to join. Each ends with a short audience Q&amp;A.</p><ul class="rooms"><li><b>Foyer 1</b><span>Patrice Désilets</span></li><li><b>Foyer 2</b><span>Jason Roberts and Thierry Boulanger</span><small>Hosted by Luis Antonio</small></li><li><b>Foyer 3, backstage</b><span>Maddy Thorson and Noel Berry</span></li></ul></div></li><li class="sm"><time>12:00 PM</time><h3>Lunch break</h3></li><li><time>1:00 PM</time><div><span class="k">In Focus</span><h3>Five talks on the main stage</h3><p class="where"><a href="#loc-diamant">Main Stage FMC, Salle Hydro-Québec</a></p><p>Each speaker shares their work and creative vision for 45 minutes, then takes questions from the audience.</p><ol class="talks"><li><time>1:00</time><span><b>Sam Barlow</b><small>Her Story, Telling Lies, Immortality</small></span></li><li class="sm"><time>1:45</time><span>Short break</span></li><li><time>1:55</time><span><b>Michał Drozdowski and Przemek Marszał</b><small>This War of Mine, Frostpunk</small></span></li><li class="sm"><time>2:40</time><span>Short break</span></li><li><time>2:50</time><span><b>Jordan Mechner</b><small>Karateka, Prince of Persia, The Last Express</small></span></li><li class="sm"><time>3:35</time><span>Long break</span></li><li><time>3:55</time><span><b>Chris Bourassa and Tyler Sigman</b><small>Darkest Dungeon</small></span></li><li class="sm"><time>4:40</time><span>Short break</span></li><li><time>4:50</time><span><b>Bennett Foddy and Gabe Cuzzillo</b><small>Getting Over It, Ape Out, Baby Steps</small></span></li><li class="sm"><time>5:30</time><span>End of the talks</span></li></ol></div></li><li><time>8:00 PM</time><div><span class="k">Party</span><h3>Biennale party</h3><p class="where">Location to be announced</p><p>Free drinks with a coupon.</p></div></li></ol>
 </div></article>
-<article class="win day" id="fri" aria-labelledby="frih"><div class="tb"><span>Studios in Quebec City</span><b>Day 2</b></div><div class="bd">
+<article class="win day" id="fri" aria-labelledby="frih"><div class="tb"><a href="#places">Studios in Quebec City ↓</a><b>Day 2</b></div><div class="bd">
  <h2 id="frih">Friday<small>June 18, 2027</small></h2>
- <ol class="sched"><li><time>10:00 AM</time><div><span class="k">Studio Sessions</span><h3>Morning studio visits</h3><p class="where">10:00 to 11:30 AM</p><p>Local game studios open their doors to our guests for smaller, more personal conversations with attendees. Each visit lasts about 90 minutes.</p><ul class="rooms"><li><b>Polymorph Games</b><span>Michał Drozdowski and Przemek Marszał</span><small>Hosted by Philippe Dion</small></li><li><b>Beenox</b><span>Jordan Mechner and Patrice Désilets</span><small>Hosted by François Taddei</small></li><li><b>Studio to be announced</b><span>Maddy Thorson and Bennett Foddy</span></li></ul></div></li><li class="sm"><time>12:00 PM</time><h3>Lunch break</h3></li><li><time>2:00 PM</time><div><span class="k">Studio Sessions</span><h3>Afternoon studio visits</h3><p class="where">2:00 to 3:30 PM</p><ul class="rooms"><li><b>Polymorph Games</b><span>Jason Roberts and Sam Barlow</span></li><li><b>Beenox</b><span>Noel Berry and Gabe Cuzzillo</span></li><li><b>Studio to be announced</b><span>Guests to be announced</span></li></ul></div></li></ol>
+ <ol class="sched"><li><time>10:00 AM</time><div><span class="k">Studio Sessions</span><h3>Morning studio visits</h3><p class="where">10:00 to 11:30 AM</p><p>Local game studios open their doors to our guests for smaller, more personal conversations with attendees. Each visit lasts about 90 minutes.</p><ul class="rooms"><li><b><a href="#loc-polymorph">Polymorph Games ↓</a></b><span>Michał Drozdowski and Przemek Marszał</span><small>Hosted by Philippe Dion</small></li><li><b><a href="#loc-beenox">Beenox ↓</a></b><span>Jordan Mechner and Patrice Désilets</span><small>Hosted by François Taddei</small></li><li><b>Studio to be announced</b><span>Maddy Thorson and Bennett Foddy</span></li></ul></div></li><li class="sm"><time>12:00 PM</time><h3>Lunch break</h3></li><li><time>2:00 PM</time><div><span class="k">Studio Sessions</span><h3>Afternoon studio visits</h3><p class="where">2:00 to 3:30 PM</p><ul class="rooms"><li><b><a href="#loc-polymorph">Polymorph Games ↓</a></b><span>Jason Roberts and Sam Barlow</span></li><li><b><a href="#loc-beenox">Beenox ↓</a></b><span>Noel Berry and Gabe Cuzzillo</span></li><li><b>Studio to be announced</b><span>Guests to be announced</span></li></ul></div></li></ol>
 </div></article>
 <p class="st0">Program subject to change.</p>
+</div></section>
+
+<section class="band cream" id="places" data-n="Locations"><div class="in">
+ <div class="top"><h2>Getting there</h2><p>Thursday is at Le Diamant, in Old Québec. On Friday, the studio sessions are in Saint-Roch, in the lower town. Open a map for directions.</p></div>
+ <div class="locs">
+<article class="win loc big" id="loc-diamant"><div class="tb"><span>Thursday, June 17</span></div>
+ <div class="lm"><img class="ph" src="img/diamant.webp" alt="Le Diamant theatre at dusk, in Old Québec" loading="lazy" width="1700" height="956"><p class="cr">Photo: Stéphane Bourgeois</p></div>
+ <div class="li"><h3>Le Diamant</h3><p class="ad">966, rue Saint-Jean, Québec</p><p>A performing arts venue in Old Québec, inside the walls, on rue Saint-Jean. All of Thursday happens here.</p><ul class="spaces"><li><b>The Foyer</b><span>Doors, coffee and pastries at 9:30 AM. Fireside chats in Foyer 1 and Foyer 2.</span></li><li><b>Backstage</b><span>Fireside chat in Foyer 3.</span></li><li><b>Main Stage FMC, Salle Hydro-Québec</b><span>The In Focus talks, from 1:00 PM.</span></li></ul>
+ <a class="btn go" href="https://www.google.com/maps/search/?api=1&amp;query=Le%20Diamant%2C%20966%20rue%20Saint-Jean%2C%20Qu%C3%A9bec%2C%20QC">Directions ↗</a></div>
+ <iframe class="map" title="Map of Le Diamant" src="https://maps.google.com/maps?q=Le%20Diamant%2C%20966%20rue%20Saint-Jean%2C%20Qu%C3%A9bec%2C%20QC&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</article>
+<article class="win loc" id="loc-polymorph"><div class="tb"><span>Friday, June 18</span></div>
+ <div class="lm"><div class="lg"><img src="img/p_polymorph.webp" alt="Polymorph Games"></div></div>
+ <div class="li"><h3>Polymorph Games</h3><p class="ad">771, rue Saint-Joseph Est, Québec</p><p>The studio behind Foundation, in the Saint-Roch neighbourhood.</p>
+ <a class="btn go" href="https://www.google.com/maps/search/?api=1&amp;query=771%20rue%20Saint-Joseph%20Est%2C%20Qu%C3%A9bec%2C%20QC">Directions ↗</a></div>
+ <iframe class="map" title="Map of Polymorph Games" src="https://maps.google.com/maps?q=771%20rue%20Saint-Joseph%20Est%2C%20Qu%C3%A9bec%2C%20QC&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</article>
+<article class="win loc" id="loc-beenox"><div class="tb"><span>Friday, June 18</span></div>
+ <div class="lm"><div class="lg"><img src="img/p_beenox.webp" alt="Beenox"></div></div>
+ <div class="li"><h3>Beenox</h3><p class="ad">305, boulevard Charest Est, Québec</p><p>An Activision studio, also in the Saint-Roch neighbourhood.</p>
+ <a class="btn go" href="https://www.google.com/maps/search/?api=1&amp;query=Beenox%2C%20305%20boulevard%20Charest%20Est%2C%20Qu%C3%A9bec%2C%20QC">Directions ↗</a></div>
+ <iframe class="map" title="Map of Beenox" src="https://maps.google.com/maps?q=Beenox%2C%20305%20boulevard%20Charest%20Est%2C%20Qu%C3%A9bec%2C%20QC&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</article>
+ </div>
 </div></section>
 
 <section class="band" id="newsletter" data-n="Newsletter"><div class="in">
@@ -161,7 +202,7 @@ nav a[aria-current]{background:var(--ink);color:var(--paper)}
 </div></section>
 </main>
 
-<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Cookie Policy</a><a href="https://artsinteractifs.com/privacy-policy/">Privacy Policy</a><span class="sp"></span><span class="ver" title="Site version">v10</span></div></footer>
+<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Cookie Policy</a><a href="https://artsinteractifs.com/privacy-policy/">Privacy Policy</a><span class="sp"></span><span class="ver" title="Site version">v11</span></div></footer>
 
 <script>
 {const nav=document.getElementById('nav'),menu=document.getElementById('menu'),om=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o);menu.textContent=o?'Close':'Menu'};

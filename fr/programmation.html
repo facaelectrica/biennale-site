@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Programmation · Biennale des arts interactifs</title>
 <link rel="alternate" hreflang="en" href="../program.html">
-<meta name="description" content="La programmation de la Biennale des arts interactifs de Québec : discussions et présentations au Diamant le 17 juin 2027, et visites en studio à Québec le 18 juin.">
+<meta name="description" content="La programmation de la Biennale des arts interactifs de Québec&nbsp;: discussions et présentations au Diamant le 17 juin 2027, et visites en studio à Québec le 18 juin.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -84,6 +84,23 @@ footer .ver{font-size:12px;opacity:.6;font-variant-numeric:tabular-nums}
 .fmts .tb{min-height:36px;font-size:15px;justify-content:space-between}
 .fmts li>div{padding:16px 18px 20px}.fmts h3{font-size:26px;margin-bottom:8px}.fmts p{font-size:16px;line-height:1.5}
 @media(min-width:860px){.fmts{grid-template-columns:repeat(3,1fr)}}
+.day .tb a{color:inherit}
+.where a{color:inherit}.rooms b a{color:inherit}
+.locs{display:grid;gap:clamp(24px,3vw,36px)}
+.loc{display:grid;grid-template-rows:auto auto 1fr auto;scroll-margin-top:96px;background:var(--paper)}
+.loc .tb{grid-column:1/-1}
+.lm{background:var(--paper);border-bottom:2px solid var(--ink)}
+.lm .ph{aspect-ratio:16/9;object-fit:cover;width:100%}
+.lm .cr{padding:4px 12px 6px;margin:0}
+.lg{height:170px;display:grid;place-items:center;padding:28px}.lg img{max-height:100%;max-width:min(100%,300px);width:auto;height:auto}
+.li{padding:20px clamp(16px,2.4vw,28px) 24px}.li h3{font-size:30px}
+.ad{font-weight:600;color:#a12c05;margin:6px 0 12px}
+.spaces{list-style:none;margin:16px 0 20px;padding:0;border-top:2px solid var(--ink)}
+.spaces li{padding:10px 0;border-bottom:1px solid #161c3033}.spaces b{display:block;font:700 19px/1.25 var(--head)}.spaces span{font-size:15.5px}
+.map{display:block;width:100%;height:260px;border:0;border-top:2px solid var(--ink);background:var(--sand2)}
+@media(min-width:900px){.locs{grid-template-columns:1fr 1fr}.loc.big{grid-column:1/-1;grid-template-columns:5fr 4fr;grid-template-rows:auto auto 1fr}
+.loc.big .lm{grid-column:1;border-bottom:0;border-right:2px solid var(--ink)}.loc.big .li{grid-column:2;grid-row:2/4}
+.loc.big .map{grid-column:1;height:300px}}
 .st0{font-size:15px;font-weight:500;margin:0}
 .note{margin-top:28px!important;font-size:16px!important;max-width:70ch;opacity:.92}
 #days{background-color:var(--sky)}
@@ -137,21 +154,45 @@ nav a[aria-current]{background:var(--ink);color:var(--paper)}
 <section class="band blue hero" id="top" data-n="Program"><div class="in">
  <div class="t"><h1>La programmation</h1>
  <p>Deux journées ouvertes à toutes les personnes détentrices d’un billet. Jeudi, des discussions et des présentations au Diamant, dans le Vieux-Québec. Vendredi, nos personnes invitées visitent des studios de jeu d’ici pour des rencontres plus intimes.</p>
- <div class="jump"><a class="btn" href="#thu">Jeudi 17 juin</a><a class="btn" href="#fri">Vendredi 18 juin</a></div>
- <ul class="fmts"><li><div class="tb"><span>Jeudi matin</span></div><div><h3>En conversation</h3><p>Trois causeries d’une heure, en même temps, dans des salles différentes. Choisissez la vôtre et restez pour la période de questions.</p></div></li><li><div class="tb"><span>Jeudi après-midi</span></div><div><h3>En focus</h3><p>Quarante-cinq minutes avec chaque personne invitée sur la scène principale : son travail, sa vision créative et vos questions.</p></div></li><li><div class="tb"><span>Vendredi</span></div><div><h3>Visites en studio</h3><p>Des studios d’ici accueillent nos personnes invitées pour des discussions de 90 minutes entre gens qui créent des œuvres interactives.</p></div></li></ul>
- <p class="note">Les discussions et les présentations seront filmées pour un documentaire sur cette première édition. Le documentaire et les discussions seront toujours offerts gratuitement sur notre site.</p></div>
+ <div class="jump"><a class="btn" href="#thu">Jeudi 17 juin</a><a class="btn" href="#fri">Vendredi 18 juin</a><a class="btn" href="#places">Comment s’y rendre</a></div>
+ <ul class="fmts"><li><div class="tb"><span>Jeudi matin</span></div><div><h3>En conversation</h3><p>Trois causeries d’une heure, en même temps, dans des salles différentes. Choisissez la vôtre et restez pour la période de questions.</p></div></li><li><div class="tb"><span>Jeudi après-midi</span></div><div><h3>En focus</h3><p>Quarante-cinq minutes avec chaque personne invitée sur la scène principale&nbsp;: son travail, sa vision créative et vos questions.</p></div></li><li><div class="tb"><span>Vendredi</span></div><div><h3>Visites en studio</h3><p>Des studios d’ici accueillent nos personnes invitées pour des discussions de 90 minutes entre gens qui créent des œuvres interactives.</p></div></li></ul>
+ </div>
 </div></section>
 
 <section class="band" id="days" data-n="Days"><div class="in">
-<article class="win day" id="thu" aria-labelledby="thuh"><div class="tb"><span>Le Diamant</span><b>Jour 1</b></div><div class="bd">
+<article class="win day" id="thu" aria-labelledby="thuh"><div class="tb"><a href="#loc-diamant">Le Diamant ↓</a><b>Jour 1</b></div><div class="bd">
  <h2 id="thuh">Jeudi<small>17 juin 2027</small></h2>
- <ol class="sched"><li class="sm"><time>9 h 30</time><h3>Accueil, café et viennoiseries au Foyer</h3></li><li class="sm"><time>10 h</time><h3>Mot de bienvenue de l’organisation</h3></li><li><time>10 h 30</time><div><span class="k">En conversation</span><h3>Trois causeries au coin du feu</h3><p>Trois discussions détendues d’une heure ont lieu en même temps dans des salles différentes. Choisissez celle à laquelle vous voulez assister. Chacune se termine par une courte période de questions du public.</p><ul class="rooms"><li><b>Foyer 1</b><span>Patrice Désilets</span></li><li><b>Foyer 2</b><span>Jason Roberts et Thierry Boulanger</span><small>Animation : Luis Antonio</small></li><li><b>Foyer 3, arrière-scène</b><span>Maddy Thorson et Noel Berry</span></li></ul></div></li><li class="sm"><time>12 h</time><h3>Pause dîner</h3></li><li><time>13 h</time><div><span class="k">En focus</span><h3>Cinq présentations sur la scène principale</h3><p class="where">Scène principale FMC, salle Hydro-Québec</p><p>Chaque personne invitée présente son travail et sa vision créative pendant 45 minutes, puis répond aux questions du public.</p><ol class="talks"><li><time>13 h</time><span><b>Sam Barlow</b><small>Her Story, Telling Lies, Immortality</small></span></li><li class="sm"><time>13 h 45</time><span>Courte pause</span></li><li><time>13 h 55</time><span><b>Michał Drozdowski et Przemek Marszał</b><small>This War of Mine, Frostpunk</small></span></li><li class="sm"><time>14 h 40</time><span>Courte pause</span></li><li><time>14 h 50</time><span><b>Jordan Mechner</b><small>Karateka, Prince of Persia, The Last Express</small></span></li><li class="sm"><time>15 h 35</time><span>Grande pause</span></li><li><time>15 h 55</time><span><b>Chris Bourassa et Tyler Sigman</b><small>Darkest Dungeon</small></span></li><li class="sm"><time>16 h 40</time><span>Courte pause</span></li><li><time>16 h 50</time><span><b>Bennett Foddy et Gabe Cuzzillo</b><small>Getting Over It, Ape Out, Baby Steps</small></span></li><li class="sm"><time>17 h 30</time><span>Fin des présentations</span></li></ol></div></li><li><time>20 h</time><div><span class="k">Fête</span><h3>La fête de la Biennale</h3><p class="where">Lieu à confirmer</p><p>Consommations gratuites avec coupon.</p></div></li></ol>
+ <ol class="sched"><li class="sm"><time>9 h 30</time><h3>Accueil, café et viennoiseries au Foyer</h3></li><li class="sm"><time>10 h</time><h3>Mot de bienvenue de l’organisation</h3></li><li><time>10 h 30</time><div><span class="k">En conversation</span><h3>Trois causeries au coin du feu</h3><p>Trois discussions détendues d’une heure ont lieu en même temps dans des salles différentes. Choisissez celle à laquelle vous voulez assister. Chacune se termine par une courte période de questions du public.</p><ul class="rooms"><li><b>Foyer 1</b><span>Patrice Désilets</span></li><li><b>Foyer 2</b><span>Jason Roberts et Thierry Boulanger</span><small>Animation&nbsp;: Luis Antonio</small></li><li><b>Foyer 3, arrière-scène</b><span>Maddy Thorson et Noel Berry</span></li></ul></div></li><li class="sm"><time>12 h</time><h3>Pause dîner</h3></li><li><time>13 h</time><div><span class="k">En focus</span><h3>Cinq présentations sur la scène principale</h3><p class="where"><a href="#loc-diamant">Scène principale FMC, salle Hydro-Québec</a></p><p>Chaque personne invitée présente son travail et sa vision créative pendant 45 minutes, puis répond aux questions du public.</p><ol class="talks"><li><time>13 h</time><span><b>Sam Barlow</b><small>Her Story, Telling Lies, Immortality</small></span></li><li class="sm"><time>13 h 45</time><span>Courte pause</span></li><li><time>13 h 55</time><span><b>Michał Drozdowski et Przemek Marszał</b><small>This War of Mine, Frostpunk</small></span></li><li class="sm"><time>14 h 40</time><span>Courte pause</span></li><li><time>14 h 50</time><span><b>Jordan Mechner</b><small>Karateka, Prince of Persia, The Last Express</small></span></li><li class="sm"><time>15 h 35</time><span>Grande pause</span></li><li><time>15 h 55</time><span><b>Chris Bourassa et Tyler Sigman</b><small>Darkest Dungeon</small></span></li><li class="sm"><time>16 h 40</time><span>Courte pause</span></li><li><time>16 h 50</time><span><b>Bennett Foddy et Gabe Cuzzillo</b><small>Getting Over It, Ape Out, Baby Steps</small></span></li><li class="sm"><time>17 h 30</time><span>Fin des présentations</span></li></ol></div></li><li><time>20 h</time><div><span class="k">Fête</span><h3>La fête de la Biennale</h3><p class="where">Lieu à confirmer</p><p>Consommations gratuites avec coupon.</p></div></li></ol>
 </div></article>
-<article class="win day" id="fri" aria-labelledby="frih"><div class="tb"><span>Studios de Québec</span><b>Jour 2</b></div><div class="bd">
+<article class="win day" id="fri" aria-labelledby="frih"><div class="tb"><a href="#places">Studios de Québec ↓</a><b>Jour 2</b></div><div class="bd">
  <h2 id="frih">Vendredi<small>18 juin 2027</small></h2>
- <ol class="sched"><li><time>10 h</time><div><span class="k">Visites en studio</span><h3>Visites du matin</h3><p class="where">De 10 h à 11 h 30</p><p>Des studios de jeu d’ici ouvrent leurs portes à nos personnes invitées pour des discussions plus intimes avec le public. Chaque visite dure environ 90 minutes.</p><ul class="rooms"><li><b>Polymorph Games</b><span>Michał Drozdowski et Przemek Marszał</span><small>Animation : Philippe Dion</small></li><li><b>Beenox</b><span>Jordan Mechner et Patrice Désilets</span><small>Animation : François Taddei</small></li><li><b>Studio à confirmer</b><span>Maddy Thorson et Bennett Foddy</span></li></ul></div></li><li class="sm"><time>12 h</time><h3>Pause dîner</h3></li><li><time>14 h</time><div><span class="k">Visites en studio</span><h3>Visites de l’après-midi</h3><p class="where">De 14 h à 15 h 30</p><ul class="rooms"><li><b>Polymorph Games</b><span>Jason Roberts et Sam Barlow</span></li><li><b>Beenox</b><span>Noel Berry et Gabe Cuzzillo</span></li><li><b>Studio à confirmer</b><span>Personnes invitées à venir</span></li></ul></div></li></ol>
+ <ol class="sched"><li><time>10 h</time><div><span class="k">Visites en studio</span><h3>Visites du matin</h3><p class="where">De 10 h à 11 h 30</p><p>Des studios de jeu d’ici ouvrent leurs portes à nos personnes invitées pour des discussions plus intimes avec le public. Chaque visite dure environ 90 minutes.</p><ul class="rooms"><li><b><a href="#loc-polymorph">Polymorph Games ↓</a></b><span>Michał Drozdowski et Przemek Marszał</span><small>Animation&nbsp;: Philippe Dion</small></li><li><b><a href="#loc-beenox">Beenox ↓</a></b><span>Jordan Mechner et Patrice Désilets</span><small>Animation&nbsp;: François Taddei</small></li><li><b>Studio à confirmer</b><span>Maddy Thorson et Bennett Foddy</span></li></ul></div></li><li class="sm"><time>12 h</time><h3>Pause dîner</h3></li><li><time>14 h</time><div><span class="k">Visites en studio</span><h3>Visites de l’après-midi</h3><p class="where">De 14 h à 15 h 30</p><ul class="rooms"><li><b><a href="#loc-polymorph">Polymorph Games ↓</a></b><span>Jason Roberts et Sam Barlow</span></li><li><b><a href="#loc-beenox">Beenox ↓</a></b><span>Noel Berry et Gabe Cuzzillo</span></li><li><b>Studio à confirmer</b><span>Personnes invitées à venir</span></li></ul></div></li></ol>
 </div></article>
 <p class="st0">Programmation sujette à changement.</p>
+</div></section>
+
+<section class="band cream" id="places" data-n="Locations"><div class="in">
+ <div class="top"><h2>Comment s’y rendre</h2><p>Jeudi, tout se passe au Diamant, dans le Vieux-Québec. Vendredi, les visites en studio ont lieu dans Saint-Roch, en basse-ville. Ouvrez une carte pour l’itinéraire.</p></div>
+ <div class="locs">
+<article class="win loc big" id="loc-diamant"><div class="tb"><span>Jeudi 17 juin</span></div>
+ <div class="lm"><img class="ph" src="../img/diamant.webp" alt="Le Diamant au crépuscule, dans le Vieux-Québec" loading="lazy" width="1700" height="956"><p class="cr">Photo&nbsp;: Stéphane Bourgeois</p></div>
+ <div class="li"><h3>Le Diamant</h3><p class="ad">966, rue Saint-Jean, Québec</p><p>Une salle de spectacle du Vieux-Québec, intra-muros, sur la rue Saint-Jean. Toute la journée de jeudi s’y déroule.</p><ul class="spaces"><li><b>Le Foyer</b><span>Accueil, café et viennoiseries à 9 h 30. Causeries au Foyer 1 et au Foyer 2.</span></li><li><b>L’arrière-scène</b><span>Causerie au Foyer 3.</span></li><li><b>Scène principale FMC, salle Hydro-Québec</b><span>Les présentations En focus, dès 13 h.</span></li></ul>
+ <a class="btn go" href="https://www.google.com/maps/search/?api=1&amp;query=Le%20Diamant%2C%20966%20rue%20Saint-Jean%2C%20Qu%C3%A9bec%2C%20QC">Itinéraire ↗</a></div>
+ <iframe class="map" title="Carte&nbsp;: Le Diamant" src="https://maps.google.com/maps?q=Le%20Diamant%2C%20966%20rue%20Saint-Jean%2C%20Qu%C3%A9bec%2C%20QC&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</article>
+<article class="win loc" id="loc-polymorph"><div class="tb"><span>Vendredi 18 juin</span></div>
+ <div class="lm"><div class="lg"><img src="../img/p_polymorph.webp" alt="Polymorph Games"></div></div>
+ <div class="li"><h3>Polymorph Games</h3><p class="ad">771, rue Saint-Joseph Est, Québec</p><p>Le studio derrière Foundation, dans le quartier Saint-Roch.</p>
+ <a class="btn go" href="https://www.google.com/maps/search/?api=1&amp;query=771%20rue%20Saint-Joseph%20Est%2C%20Qu%C3%A9bec%2C%20QC">Itinéraire ↗</a></div>
+ <iframe class="map" title="Carte&nbsp;: Polymorph Games" src="https://maps.google.com/maps?q=771%20rue%20Saint-Joseph%20Est%2C%20Qu%C3%A9bec%2C%20QC&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</article>
+<article class="win loc" id="loc-beenox"><div class="tb"><span>Vendredi 18 juin</span></div>
+ <div class="lm"><div class="lg"><img src="../img/p_beenox.webp" alt="Beenox"></div></div>
+ <div class="li"><h3>Beenox</h3><p class="ad">305, boulevard Charest Est, Québec</p><p>Un studio d’Activision, lui aussi dans le quartier Saint-Roch.</p>
+ <a class="btn go" href="https://www.google.com/maps/search/?api=1&amp;query=Beenox%2C%20305%20boulevard%20Charest%20Est%2C%20Qu%C3%A9bec%2C%20QC">Itinéraire ↗</a></div>
+ <iframe class="map" title="Carte&nbsp;: Beenox" src="https://maps.google.com/maps?q=Beenox%2C%20305%20boulevard%20Charest%20Est%2C%20Qu%C3%A9bec%2C%20QC&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</article>
+ </div>
 </div></section>
 
 <section class="band" id="newsletter" data-n="Newsletter"><div class="in">
@@ -161,7 +202,7 @@ nav a[aria-current]{background:var(--ink);color:var(--paper)}
 </div></section>
 </main>
 
-<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Politique relative aux témoins</a><a href="https://artsinteractifs.com/privacy-policy/">Politique de confidentialité</a><span class="sp"></span><span class="ver" title="Version du site">v10</span></div></footer>
+<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Politique relative aux témoins</a><a href="https://artsinteractifs.com/privacy-policy/">Politique de confidentialité</a><span class="sp"></span><span class="ver" title="Version du site">v11</span></div></footer>
 
 <script>
 {const nav=document.getElementById('nav'),menu=document.getElementById('menu'),om=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o);menu.textContent=o?'Fermer':'Menu'};
