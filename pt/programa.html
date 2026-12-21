@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<title>Programa · Bienal de Artes Interativas</title>
+<link rel="alternate" hreflang="en" href="../program.html">
+<link rel="alternate" hreflang="fr" href="../fr/programmation.html">
+<meta name="description" content="O programa da Bienal de Artes Interativas do Quebeque: conversas e palestras no Le Diamant a 17 de junho de 2027, sessões em estúdio na cidade do Quebeque a 18 de junho e um concerto a 19 de junho.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Jost:wght@600;700;800&display=swap">
+<style>
+
+:root{color-scheme:light;--blue:#2861ce;--deep:#0b3fae;--cream:#f7f2dc;--paper:#fffbee;--sand:#ddd2ab;--sand2:#e9e0c1;--ink:#161c30;--bar:#634449;--red:#d63a0a;--orange:#f04b15;--yellow:#f1e473;--green:#2fae5f;--dk:#033a27;--pink:#f29a81;--teal:#36a7c0;--sky:#4dafff;--grain:url(../img/grain.webp);--head:Jost,Futura,"Century Gothic",sans-serif;--up:#fffbe9 #a3946c #a3946c #fffbe9;--down:#a3946c #fffbe9 #fffbe9 #a3946c}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--blue);color:var(--ink);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:1.04;text-wrap:balance}
+h1,h2{font-weight:800;text-transform:uppercase;letter-spacing:-.005em}
+h2{font-size:clamp(36px,5vw,62px)}
+h3{font-weight:700;font-size:24px;line-height:1.15}
+p{margin:0 0 1em;text-wrap:pretty}p:last-child{margin-bottom:0}
+a{color:inherit;text-underline-offset:3px}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}
+.nb{white-space:nowrap}.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--paper);padding:10px 16px}
+
+.band{padding:clamp(56px,8vw,112px) max(5vw,20px);background-image:var(--grain)}
+.in{max-width:1240px;margin:auto}
+.blue{background-color:var(--blue);color:var(--paper)}
+.cream{background-color:var(--cream)}
+.top{display:grid;gap:14px 48px;margin-bottom:clamp(28px,4vw,48px)}
+.top p{max-width:60ch;font-size:19px}
+@media(min-width:900px){.top{grid-template-columns:1fr 1fr;align-items:end}}
+
+/* bevelled controls, from the poster's game window */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:9px 22px;background:var(--sand);color:var(--ink);border:3px solid;border-color:var(--up);border-radius:0;font-weight:600;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--sand2)}.btn:active{border-color:var(--down)}
+.btn.go{background:var(--yellow);border-color:#fffbe0 #a89a2c #a89a2c #fffbe0}.btn.go:hover{background:#f8ee97}
+.btn svg,.ic svg{width:20px;height:20px;flex:none}
+
+/* header: a desktop menu bar */
+header{position:sticky;top:0;z-index:20;background:var(--sand2);border-bottom:3px solid #a3946c;box-shadow:inset 0 2px #fffbe9}
+.hd{max-width:1400px;margin:auto;padding:0 max(2.2vw,16px);min-height:66px;display:flex;align-items:center;gap:22px}
+.hd .logo img{height:46px;width:auto}
+.when{font-size:14px;line-height:1.3;font-weight:500;border-left:2px solid #a3946c;padding-left:16px}
+nav{margin-left:auto;display:flex;align-items:center;gap:2px}
+nav a{padding:10px 12px;font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap}
+nav a:hover{background:var(--blue);color:var(--paper)}
+#menu{display:none;margin-left:auto}
+.lang{order:5;display:flex;flex:none;border:2px solid #a3946c;font-weight:600;font-size:14px;line-height:1}
+.lang a,.lang span{padding:7px 9px;text-decoration:none}.lang a:hover{background:var(--blue);color:var(--paper)}
+.lang [aria-current]{background:var(--ink);color:var(--paper)}
+@media(max-width:1250px){
+ .lang{margin-left:auto}#menu{order:6;margin-left:0}
+ #menu{display:inline-flex}
+ nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--sand2);border-bottom:3px solid #a3946c;padding:8px max(2.2vw,16px) 16px;max-height:calc(100dvh - 70px);overflow:auto}
+ nav.open{display:grid;grid-template-columns:1fr 1fr}
+ nav a{padding:13px 10px;font-size:18px;border-bottom:1px solid #c9bd94}
+}
+@media(max-width:620px){.when{display:none}.hd{justify-content:space-between}}
+
+footer{background:var(--ink);color:var(--cream);padding:30px max(5vw,20px);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center}footer .sp{margin-left:auto}
+@media(max-width:1100px){footer .sp{margin:0;width:100%}}
+footer .ver{font-size:12px;opacity:.6;font-variant-numeric:tabular-nums}
+
+.win{background:var(--sand);border:2px solid var(--ink);box-shadow:10px 10px 0 #161c3033}
+.tb{background:var(--bar);color:var(--paper);min-height:40px;padding:5px 14px;display:flex;align-items:center;gap:12px;font-weight:600;font-size:16px}
+.win .ph{aspect-ratio:16/9;object-fit:cover;width:100%}
+.st{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:9px 12px;border-top:3px solid #fffbe9;font-size:15px;font-weight:500}
+.ic{width:32px;height:32px;display:grid;place-items:center;border:2px solid;border-color:var(--up);background:var(--sand2)}.ic svg{width:16px;height:16px}
+.ic.gr{background:var(--green)}.ic.r{background:var(--orange)}
+
+
+/* program */
+.hero{padding-block:clamp(44px,6vw,88px)}
+.hero h1{font-size:clamp(28px,9vw,104px);line-height:1}
+.hero .t>p{font-size:20px;max-width:62ch;margin:24px 0 30px}
+.jump{display:flex;flex-wrap:wrap;gap:10px}
+.fmts{display:grid;gap:14px;list-style:none;margin:clamp(30px,4vw,48px) 0 0;padding:0}
+.fmts li{background:var(--paper);color:var(--ink);border:2px solid var(--ink);box-shadow:8px 8px 0 #0b2f7c66}
+.fmts .tb{min-height:36px;font-size:15px;justify-content:space-between}
+.fmts li>div{padding:16px 18px 20px}.fmts h3{font-size:26px;margin-bottom:8px}.fmts p{font-size:16px;line-height:1.5}
+@media(min-width:620px){.fmts{grid-template-columns:1fr 1fr}}@media(min-width:1100px){.fmts{grid-template-columns:repeat(4,1fr)}}
+.day .tb a{color:inherit}
+.where a{color:inherit}.rooms b a{color:inherit}
+.locs{display:grid;gap:clamp(24px,3vw,36px)}
+.loc{display:grid;grid-template-rows:auto auto 1fr auto;scroll-margin-top:96px;background:var(--paper)}
+.loc .tb{grid-column:1/-1}
+.lm{background:var(--paper);border-bottom:2px solid var(--ink)}
+.lm .ph{aspect-ratio:16/9;object-fit:cover;width:100%}
+.lm .cr{padding:4px 12px 6px;margin:0}
+.lg{height:170px;display:grid;place-items:center;padding:28px}.lg img{max-height:100%;max-width:min(100%,300px);width:auto;height:auto}
+.li{padding:20px clamp(16px,2.4vw,28px) 24px}.li h3{font-size:30px}
+.ad{font-weight:600;color:#a12c05;margin:6px 0 12px}
+.spaces{list-style:none;margin:16px 0 20px;padding:0;border-top:2px solid var(--ink)}
+.spaces li{padding:10px 0;border-bottom:1px solid #161c3033}.spaces b{display:block;font:700 19px/1.25 var(--head)}.spaces span{font-size:15.5px}
+.map{display:block;width:100%;height:260px;border:0;border-top:2px solid var(--ink);background:var(--sand2)}
+@media(min-width:900px){.locs{grid-template-columns:1fr 1fr}.loc.big{grid-column:1/-1;grid-template-columns:5fr 4fr;grid-template-rows:auto auto 1fr}
+.loc.big .lm{grid-column:1;border-bottom:0;border-right:2px solid var(--ink)}.loc.big .li{grid-column:2;grid-row:2/4}
+.loc.big .map{grid-column:1;height:300px}}
+.st0{font-size:15px;font-weight:500;margin:0}
+.note{margin-top:28px!important;font-size:16px!important;max-width:70ch;opacity:.92}
+#days{background-color:var(--sky)}
+#days .in{display:grid;gap:clamp(28px,4vw,44px)}
+.day{scroll-margin-top:96px}
+.day .tb{justify-content:space-between;font-size:17px}
+.day .tb b{font:700 15px var(--head);letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.day .bd{background:var(--paper);border-top:3px solid #fffbe9;padding:clamp(18px,3vw,32px)}
+.day h2{font-size:clamp(34px,5vw,56px)}
+.day h2 small{display:block;font:600 19px/1.4 "IBM Plex Sans",sans-serif;text-transform:none;letter-spacing:0;margin-top:8px;color:#a12c05}
+.sched{list-style:none;margin:22px 0 0;padding:0;border-top:3px solid var(--ink)}
+.sched>li{display:grid;grid-template-columns:150px 1fr;gap:4px 22px;padding:18px 0;border-bottom:1px solid #161c3055}
+.sched>li.sm{padding:10px 0;color:#454a5c}.sched>li.sm h3{font:500 17px/1.4 "IBM Plex Sans",sans-serif}
+.sched .where{font-size:15px;font-weight:500;color:#454a5c;margin-top:4px}
+.rooms{display:grid;gap:10px;list-style:none;margin:16px 0 0;padding:0}
+.rooms li{background:var(--sand2);border:2px solid;border-color:var(--up);padding:10px 14px}
+.rooms small{display:block;font-size:14px;margin-top:4px;color:#454a5c}
+.rooms b{display:block;font-size:14px;font-weight:600;color:#a12c05;margin-bottom:2px}.rooms span{display:block;font:700 19px/1.25 var(--head)}
+@media(min-width:760px){.rooms{grid-template-columns:repeat(3,1fr)}}
+.talks{list-style:none;margin:14px 0 0;padding:0;border-top:2px solid var(--ink)}
+.talks li{display:grid;grid-template-columns:76px 1fr;gap:2px 16px;padding:12px 0;border-bottom:1px solid #161c3033}
+.talks li.sm{color:#454a5c;font-size:15px;padding:7px 0}
+.talks time{font-weight:600;font-variant-numeric:tabular-nums}.talks b{font:700 21px/1.2 var(--head);display:block}.talks small{font-size:15px;color:#454a5c}
+.sched time{font-weight:600;font-variant-numeric:tabular-nums}
+.sched h3{font-size:26px}.sched .k{display:inline-block;font-size:14px;font-weight:600;padding:1px 8px;margin-bottom:6px;background:var(--yellow);border:1px solid var(--ink)}
+.sched p{margin:6px 0 0;font-size:16px}.sched .who{font-weight:600}
+@media(max-width:620px){.sched>li{grid-template-columns:1fr}}
+.soon{display:flex;gap:16px;align-items:center;margin-top:22px;padding:18px;border:2px dashed #161c3077;font-size:18px;font-weight:500}
+.soon .ic{flex:none;width:40px;height:40px}.soon .ic svg{width:20px;height:20px}
+#newsletter{background-color:var(--red);color:var(--paper)}
+#newsletter .in{display:grid;gap:30px;align-items:center}
+@media(min-width:900px){#newsletter .in{grid-template-columns:1fr 190px}}
+#newsletter .bird{width:190px}@media(max-width:899px){#newsletter .bird{display:none}}
+#newsletter p{font-size:19px;max-width:60ch;margin:16px 0 24px}
+#newsletter h2{font-size:clamp(28px,9vw,62px)}
+nav a[aria-current]{background:var(--ink);color:var(--paper)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar para o conteúdo</a>
+<header data-n="Cabeçalho"><div class="hd">
+ <a class="logo" href="./" aria-label="Bienal de Artes Interativas do Quebeque, início"><img src="../img/logo.webp" alt="Bienal de Artes Interativas do Quebeque" width="720" height="263"></a>
+ <div class="when">17 a 19 de junho de 2027<br>Le Diamant, Quebeque</div>
+ <button id="menu" class="btn" aria-expanded="false" aria-controls="nav">Menu</button>
+ <nav id="nav" aria-label="Principal"><a href="programa.html" aria-current="page">Programa</a><a href="./#guests">Convidados</a><a href="./#about">Sobre</a><a href="./#team">Equipa</a><a href="./#news">Notícias</a><a href="./#faq">FAQ</a><a href="./#partners">Parceiros</a><a href="./#contact">Contacto</a></nav>
+ <div class="lang" aria-label="Idioma"><a href="../program.html" lang="en" hreflang="en" title="English version">EN</a><a href="../fr/programmation.html" lang="fr" hreflang="fr" title="Version française">FR</a><span aria-current="true">PT</span></div>
+</div></header>
+
+<main id="main">
+<section class="band blue hero" id="top" data-n="Programa"><div class="in">
+ <div class="t"><h1>O programa</h1>
+ <p>Três dias na cidade do Quebeque. Na quinta-feira, conversas e palestras no Le Diamant, no Velho Quebeque. Na sexta-feira, as Sessões em Estúdio: encontro marcado com os nossos convidados em estúdios de jogos locais para conversas mais intimistas e pessoais. No sábado, um concerto.</p>
+ <div class="jump"><a class="btn" href="#thu">Quinta-feira, 17 de junho</a><a class="btn" href="#fri">Sexta-feira, 18 de junho</a><a class="btn" href="#sat">Sábado, 19 de junho</a><a class="btn" href="#places">Como chegar</a></div>
+ <ul class="fmts"><li><div class="tb"><span>Quinta-feira de manhã</span></div><div><h3>À Conversa</h3><p>Três conversas informais de uma hora, em simultâneo, em salas diferentes. Escolha uma e fique para as perguntas do público.</p></div></li><li><div class="tb"><span>Quinta-feira à tarde</span></div><div><h3>Em Foco</h3><p>Quarenta e cinco minutos com cada orador no palco principal: o seu trabalho, a sua visão criativa e as perguntas do público.</p></div></li><li><div class="tb"><span>Sexta-feira</span></div><div><h3>Sessões em Estúdio</h3><p>Estúdios locais acolhem os nossos convidados para conversas de 90 minutos entre pessoas que criam obras interativas.</p></div></li><li><div class="tb"><span>Sábado</span></div><div><h3>Concerto</h3><p>Um concerto a 19 de junho. Mais informações em breve.</p></div></li></ul>
+ </div>
+</div></section>
+
+<section class="band" id="days" data-n="Dias"><div class="in">
+<article class="win day" id="thu" aria-labelledby="thuh"><div class="tb"><a href="#loc-diamant">Le Diamant ↓</a><b>Dia 1</b></div><div class="bd">
+ <h2 id="thuh">Quinta-feira<small>17 de junho de 2027</small></h2>
+ <ol class="sched"><li class="sm"><time>9h30</time><h3>Abertura de portas, com café e pastelaria no Foyer</h3></li><li class="sm"><time>10h00</time><h3>Boas-vindas da organização</h3></li><li><time>10h30</time><div><span class="k">À Conversa</span><h3>Três conversas informais</h3><p>Três conversas descontraídas, de uma hora, decorrem em simultâneo em salas diferentes. Escolha aquela a que quer assistir. Cada uma termina com um breve período de perguntas do público.</p><ul class="rooms"><li><b>Foyer 1</b><span>Patrice Désilets</span></li><li><b>Foyer 2</b><span>Jason Roberts e Thierry Boulanger</span></li><li><b>Foyer 3, bastidores</b><span>Maddy Thorson e Noel Berry</span></li></ul></div></li><li class="sm"><time>12h00</time><h3>Pausa para almoço</h3></li><li><time>13h00</time><div><span class="k">Em Foco</span><h3>Cinco palestras no palco principal</h3><p class="where"><a href="#loc-diamant">Palco principal FMC, Salle Hydro-Québec</a></p><p>Cada orador apresenta o seu trabalho e a sua visão criativa durante 45 minutos e responde depois às perguntas do público.</p><ol class="talks"><li><time>13h00</time><span><b>Sam Barlow</b><small>Her Story, Telling Lies, Immortality</small></span></li><li class="sm"><time>13h45</time><span>Pausa curta</span></li><li><time>13h55</time><span><b>Michał Drozdowski e Przemek Marszał</b><small>This War of Mine, Frostpunk</small></span></li><li class="sm"><time>14h40</time><span>Pausa curta</span></li><li><time>14h50</time><span><b>Jordan Mechner</b><small>Karateka, Prince of Persia, The Last Express</small></span></li><li class="sm"><time>15h35</time><span>Pausa longa</span></li><li><time>15h55</time><span><b>Chris Bourassa e Tyler Sigman</b><small>Darkest Dungeon</small></span></li><li class="sm"><time>16h40</time><span>Pausa curta</span></li><li><time>16h50</time><span><b>Bennett Foddy e Gabe Cuzzillo</b><small>Getting Over It, Ape Out, Baby Steps</small></span></li><li class="sm"><time>17h30</time><span>Fim das palestras</span></li></ol></div></li><li><time>20h00</time><div><span class="k">Festa</span><h3>Festa da Bienal</h3><p class="where">Local a anunciar</p><p>Bebidas gratuitas mediante senha.</p></div></li></ol>
+</div></article>
+<article class="win day" id="fri" aria-labelledby="frih"><div class="tb"><a href="#places">Estúdios na cidade do Quebeque ↓</a><b>Dia 2</b></div><div class="bd">
+ <h2 id="frih">Sexta-feira<small>18 de junho de 2027</small></h2>
+ <ol class="sched"><li><time>10h00</time><div><span class="k">Sessões em Estúdio</span><h3>Sessões em Estúdio da manhã</h3><p class="where">Das 10h00 às 11h30</p><p>Estúdios de jogos locais abrem as portas aos nossos convidados para conversas mais intimistas e pessoais com os participantes. Cada sessão dura cerca de 90 minutos.</p><ul class="rooms"><li><b><a href="#loc-polymorph">Polymorph Games ↓</a></b><span>Michał Drozdowski e Przemek Marszał</span><small>Moderação: Philippe Dion</small></li><li><b><a href="#loc-beenox">Beenox ↓</a></b><span>Jordan Mechner e Patrice Désilets</span><small>Moderação: François Taddei</small></li><li><b>Estúdio a anunciar</b><span>Maddy Thorson e Bennett Foddy</span></li></ul></div></li><li class="sm"><time>12h00</time><h3>Pausa para almoço</h3></li><li><time>14h00</time><div><span class="k">Sessões em Estúdio</span><h3>Sessões em Estúdio da tarde</h3><p class="where">Das 14h00 às 15h30</p><ul class="rooms"><li><b><a href="#loc-polymorph">Polymorph Games ↓</a></b><span>Jason Roberts e Sam Barlow</span></li><li><b><a href="#loc-beenox">Beenox ↓</a></b><span>Noel Berry e Gabe Cuzzillo</span></li><li><b>Estúdio a anunciar</b><span>Convidados a anunciar</span></li></ul></div></li></ol>
+</div></article>
+<article class="win day" id="sat" aria-labelledby="sath"><div class="tb"><span>Local a anunciar</span><b>Dia 3</b></div><div class="bd">
+ <h2 id="sath">Sábado<small>19 de junho de 2027</small></h2>
+ <ol class="sched"><li><time>Hora a anunciar</time><div><span class="k">Concerto</span><h3>Concerto</h3><p>Mais informações em breve.</p></div></li></ol>
+</div></article>
+<p class="st0">Programa sujeito a alterações.</p>
+</div></section>
+
+<section class="band cream" id="places" data-n="Locais"><div class="in">
+ <div class="top"><h2>Como chegar</h2><p>A quinta-feira decorre no Le Diamant, no Velho Quebeque. Na sexta-feira, as Sessões em Estúdio são em Saint-Roch, na parte baixa da cidade. Abra um mapa para ver o percurso.</p></div>
+ <div class="locs">
+<article class="win loc big" id="loc-diamant"><div class="tb"><span>Quinta-feira, 17 de junho</span></div>
+ <div class="lm"><img class="ph" src="../img/diamant.webp" alt="O teatro Le Diamant ao anoitecer, no Velho Quebeque" loading="lazy" width="1700" height="956"><p class="cr">Foto: Stéphane Bourgeois</p></div>
+ <div class="li"><h3>Le Diamant</h3><p class="ad">966, rue Saint-Jean, Québec</p><p>Uma sala de espetáculos no Velho Quebeque, dentro das muralhas, na rue Saint-Jean. Toda a quinta-feira decorre aqui.</p><ul class="spaces"><li><b>O Foyer</b><span>Abertura de portas, café e pastelaria às 9h30. Conversas informais no Foyer 1 e no Foyer 2.</span></li><li><b>Bastidores</b><span>Conversa informal no Foyer 3.</span></li><li><b>Palco principal FMC, Salle Hydro-Québec</b><span>As palestras Em Foco, a partir das 13h00.</span></li></ul>
+ <a class="btn go" href="https://www.google.com/maps/search/?api=1&amp;query=Le%20Diamant%2C%20966%20rue%20Saint-Jean%2C%20Qu%C3%A9bec%2C%20QC">Percurso ↗</a></div>
+ <iframe class="map" title="Mapa do Le Diamant" src="https://maps.google.com/maps?q=Le%20Diamant%2C%20966%20rue%20Saint-Jean%2C%20Qu%C3%A9bec%2C%20QC&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</article>
+<article class="win loc" id="loc-polymorph"><div class="tb"><span>Sexta-feira, 18 de junho</span></div>
+ <div class="lm"><a class="lg" href="https://www.polymorph.games/" title="Polymorph Games"><img src="../img/p_polymorph.webp" alt="Polymorph Games"></a></div>
+ <div class="li"><h3>Polymorph Games</h3><p class="ad">771, rue Saint-Joseph Est, Québec</p><p>O estúdio responsável por Foundation, no bairro de Saint-Roch.</p>
+ <a class="btn go" href="https://www.google.com/maps/search/?api=1&amp;query=771%20rue%20Saint-Joseph%20Est%2C%20Qu%C3%A9bec%2C%20QC">Percurso ↗</a></div>
+ <iframe class="map" title="Mapa: Polymorph Games" src="https://maps.google.com/maps?q=771%20rue%20Saint-Joseph%20Est%2C%20Qu%C3%A9bec%2C%20QC&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</article>
+<article class="win loc" id="loc-beenox"><div class="tb"><span>Sexta-feira, 18 de junho</span></div>
+ <div class="lm"><a class="lg" href="https://www.beenox.com/" title="Beenox"><img src="../img/p_beenox.webp" alt="Beenox"></a></div>
+ <div class="li"><h3>Beenox</h3><p class="ad">305, boulevard Charest Est, Québec</p><p>Um estúdio da Activision, também no bairro de Saint-Roch.</p>
+ <a class="btn go" href="https://www.google.com/maps/search/?api=1&amp;query=Beenox%2C%20305%20boulevard%20Charest%20Est%2C%20Qu%C3%A9bec%2C%20QC">Percurso ↗</a></div>
+ <iframe class="map" title="Mapa: Beenox" src="https://maps.google.com/maps?q=Beenox%2C%20305%20boulevard%20Charest%20Est%2C%20Qu%C3%A9bec%2C%20QC&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</article>
+ </div>
+</div></section>
+
+<section class="band" id="newsletter" data-n="Newsletter"><div class="in">
+ <div><h2>Fique a par de tudo</h2><p>Subscreva a nossa newsletter para saber em primeira mão as novidades sobre bilhetes, novos convidados e alterações ao programa.</p>
+ <div class="jump"><a class="btn go" href="./#newsletter">Subscrever a newsletter</a><a class="btn" href="./#guests">Conhecer os convidados</a></div></div>
+ <img class="bird" src="../img/bird_w.webp" alt="" width="360" height="360">
+</div></section>
+</main>
+
+<footer><div class="in"><span>© 2026 Société des arts interactifs</span><a href="https://artsinteractifs.com/cookie-policy/">Política de cookies</a><a href="https://artsinteractifs.com/privacy-policy/">Política de privacidade</a><span class="sp"></span><span class="ver" title="Versão do site">v18</span></div></footer>
+
+<script>
+{const nav=document.getElementById('nav'),menu=document.getElementById('menu'),om=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o);menu.textContent=o?'Fechar':'Menu'};
+menu.onclick=()=>om(!nav.classList.contains('open'));nav.addEventListener('click',()=>om(false));}
+</script>
+</body>
+</html>
